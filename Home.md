@@ -1,4 +1,4 @@
-Welcome to the dungeonChat wiki!
+Welcome to the Disinterest wiki!
 
 Live Project: [Unavailable](unavailable "not yet available")
 
