@@ -2,8 +2,7 @@ Welcome to the Disinterest wiki!
 
 Live Project: [Unavailable](unavailable "not yet available")
 
-# DungeonChat
-
+# Disinterest
 
 + [Overview](https://github.com/stkterry/disinterest/wiki/Overview "Overview")
 
