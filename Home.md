@@ -1,6 +1,6 @@
 Welcome to the Disinterest wiki!
 
-Live Project: [Unavailable](unavailable "not yet available")
+Live Project: [Disinterest](https://disinterest-aa.herokuapp.com/#/ "Check out the live site!")
 
 # Disinterest
 
